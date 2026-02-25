@@ -1,0 +1,15 @@
+Hello World
+This is a test file
+Hello World
+Python is awesome
+This is a test file
+Docker containers are great
+Hello World
+Python is awesome
+Testing duplicate detection
+This is a test file
+Unique line here
+Python is awesome
+Another unique line
+Docker containers are great
+Hello World
